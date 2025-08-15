@@ -1,18 +1,7 @@
-# Sample Hardhat Project
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
+# Checkmate-Journal Hashing
 
-Try running some of the following tasks:
-
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat ignition deploy ./ignition/modules/Lock.ts
-```
- 
-# Checkmate Journal Hashing
+Checkmate-Journal Hashing is a Solidity smart contract that allows users to securely store and manage hashes of their journal entries on the Ethereum blockchain. Each user can add new journal hashes, retrieve all their stored hashes, and check the total number of hashes they have submitted. This system provides integrity and traceability for journal data, ensuring that entries are tamper-proof and verifiable without revealing the actual content of the journals.
 
 ## Introduction
 Checkmate Journal Hashing is a smart contract project designed to securely store and manage journal entry hashes on the Ethereum blockchain. Each user can add their own journal hashes, retrieve all their hashes, and check the count of their entries. This ensures integrity and traceability for journal data without exposing the actual content.
