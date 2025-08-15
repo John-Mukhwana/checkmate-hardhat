@@ -12,7 +12,6 @@ describe("JournalHash", function () {
   [owner, addr1] = await hardhatEthers.getSigners();
   const JournalHash = await hardhatEthers.getContractFactory("JournalHash");
     journalHash = await JournalHash.deploy();
-    await journalHash.deployed();
   });
 
   it("should add a journal hash for the sender", async function () {

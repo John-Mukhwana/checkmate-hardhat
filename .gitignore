@@ -15,3 +15,33 @@ node_modules
 
 # Hardhat Ignition default folder for deployments against a local node
 ignition/deployments/chain-31337
+
+# Node modules
+node_modules/
+pnpm-lock.yaml
+
+# Hardhat artifacts and cache
+artifacts/
+cache/
+typechain-types/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+coverage.json
+
+# Log files
+*.log
+
+# Build info
+build-info/

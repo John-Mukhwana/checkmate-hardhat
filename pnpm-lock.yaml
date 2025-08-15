@@ -14,6 +14,9 @@ importers:
       dotenv:
         specifier: ^17.2.1
         version: 17.2.1
+      solidity-coverage:
+        specifier: ^0.8.16
+        version: 0.8.16(hardhat@2.26.3(ts-node@10.9.2(@types/node@24.3.0)(typescript@5.9.2))(typescript@5.9.2))
     devDependencies:
       '@nomicfoundation/hardhat-ethers':
         specifier: ^3.1.0
